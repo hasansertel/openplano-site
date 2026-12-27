@@ -1,0 +1,8 @@
+@font-face{font-family:Bricolage;src:url(img/yazi/BricolageGrotesque.woff2) format("woff2");font-weight:200 800;font-display:swap}@font-face{font-family:Plex;src:url(img/yazi/IBMPlexSans.woff2) format("woff2");font-weight:100 700;font-display:swap}
+:root{color-scheme:light dark;--ana:#0b4f4a;--yazi:#14201f;--soluk:#4c5a59;--cizgi:#cfdbd8;--zemin:#fff}
+@media(prefers-color-scheme:dark){:root{--ana:#7cc4bb;--yazi:#e6eceb;--soluk:#a3b1af;--cizgi:#2c3a39;--zemin:#101817}}
+*{box-sizing:border-box}body{margin:0;background:var(--zemin);color:var(--yazi);font:17px/1.6 Plex,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;overflow-wrap:anywhere}
+.sar{max-width:42rem;margin:0 auto;padding:32px 20px 64px}h1,h2{font-family:Bricolage,Plex,system-ui,sans-serif;text-wrap:balance}h1{font-size:2rem;line-height:1.1;letter-spacing:-.02em;margin:0 0 16px}h2{font-size:1.25rem;line-height:1.3;margin:32px 0 8px}
+p{margin:0 0 12px}ul{margin:0 0 12px;padding-inline-start:22px}li{margin:4px 0}a{color:var(--ana)}a:focus-visible{outline:3px solid var(--ana);outline-offset:2px}
+.isaret{display:block;width:72px;height:72px;margin:0 0 20px}.kucuk{color:var(--soluk);font-size:.94rem}
+.baglar a,.diller a{display:inline-block;padding:12px 0;margin-inline-end:20px}.diller{border-top:1px solid var(--cizgi);margin-top:40px;padding-top:12px}
